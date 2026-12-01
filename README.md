@@ -81,5 +81,6 @@ python scripts/skill_playbook_registry.py --validate
 - **Security Policy:** Do not open public issues for security vulnerabilities—follow [SECURITY.md](SECURITY.md) and [docs/approval-policy.md](docs/approval-policy.md).
 - **Sharing:** Ready-to-use launch notes are available in [docs/launch-announcement.md](docs/launch-announcement.md).
 
-## License
-Licensed under the [Apache License 2.0](LICENSE).
+## License & Maintainer
+- **Maintainer:** Ravi Pratap Singh (`@rajputravisingh08`)
+- **License:** Licensed under the [Apache License 2.0](LICENSE).

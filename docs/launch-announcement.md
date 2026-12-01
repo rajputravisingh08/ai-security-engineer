@@ -28,3 +28,8 @@ Try it locally, star or open an issue/PR if useful!
 - **License:** Apache-2.0
 - **Requirements:** Python 3.9+ (stdlib only for core scripts)
 - **Keywords / Topics:** `ai-security`, `appsec`, `devsecops`, `ai-coding-agents`, `security-audit`, `python`, `agent-skills`
+
+## Suggested Communities & Directories (Manual Submission Only)
+- GitHub Topics / Awesome Agent & AppSec Lists
+- DEV Community (`dev.to`), Hacker News (`Show HN`), Reddit (`r/appsec`, `r/netsec`, `r/artificial`)
+- Product Hunt or open-source developer newsletters (share manually; never spam or auto-post)

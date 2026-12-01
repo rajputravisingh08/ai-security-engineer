@@ -293,3 +293,8 @@
 - Added `.github/ISSUE_TEMPLATE/bug_report.yml`, `.github/ISSUE_TEMPLATE/feature_request.yml`, `.github/PULL_REQUEST_TEMPLATE.md`, `CODE_OF_CONDUCT.md`, and `docs/launch-announcement.md`.
 - Upgraded `README.md` with quick-start, clone/ZIP download, `"Setup this repository."`, scanner dry-run example, agent compatibility matrix, testing commands, bug/security/contributing guidance, and honest limitations; added `structure_validator.py` and `setup_repository.py` checks to `.github/workflows/validate.yml`.
 - Reset local unpushed `.git` commit history to use GitHub noreply author email (`rajputravisingh08@users.noreply.github.com`) so no private email address is exposed in commit metadata.
+
+## 2026-12-02 — Maintainer Attribution & Community Directories Update
+
+- Added maintainer attribution (`Ravi Pratap Singh (@rajputravisingh08)`) in `README.md` and manual open-source directory/community guidance in `docs/launch-announcement.md`.
+- Confirmed `git ls-remote origin` exits `0` with empty remote refs (push pending interactive Git Credential Manager sign-in).
