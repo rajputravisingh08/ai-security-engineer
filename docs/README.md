@@ -3,6 +3,7 @@
 ## Existing Documents
 - [architecture.md](architecture.md) — Progressive-disclosure design, capability negotiation, universal provider contract, UI quality, autonomous development workflow, and verification-first reporting.
 - [approval-policy.md](approval-policy.md) — Testing scope policy and auto-fix vs. approval-required matrix.
+- [SETUP_GUIDE.md](SETUP_GUIDE.md) — Complete end-to-end setup guide (download/clone, agent paths, helper commands, testing, and troubleshooting).
 - [installation.md](installation.md) — Multi-agent installation, placement paths, capability boundaries, and verification guide.
 - [future-project-setup.md](future-project-setup.md) — Beginner-friendly guide for `"Setup this repository."` in future projects.
 - [launch-announcement.md](launch-announcement.md) — Open-source tagline, announcement post, and directory submission summary.

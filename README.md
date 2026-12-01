@@ -28,6 +28,9 @@ Generic AI coding prompts either flood context windows with irrelevant checklist
 Requires **Python 3.9+** (standard library only for all bundled scripts). See [docs/installation.md](docs/installation.md) for full details.
 
 ## Download & Installation
+
+> For step-by-step instructions across Windows, macOS, Linux, Google Antigravity, OpenAI Codex, Claude Code, and all helper scripts, see the **[Complete Setup Guide](docs/SETUP_GUIDE.md)**.
+
 1. **Clone via Git:**
    ```bash
    git clone https://github.com/rajputravisingh08/ai-security-engineer.git
