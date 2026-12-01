@@ -27,7 +27,7 @@ Try it locally, star or open an issue/PR if useful!
 - **Repository:** https://github.com/rajputravisingh08/ai-security-engineer
 - **License:** Apache-2.0
 - **Requirements:** Python 3.9+ (stdlib only for core scripts)
-- **Keywords / Topics:** `ai-security`, `appsec`, `devsecops`, `ai-coding-agents`, `security-audit`, `python`, `agent-skills`
+- **Keywords / Topics:** `ai-security`, `appsec`, `devsecops`, `ai-agents`, `agent-skills`, `security-audit`, `ui-ux`, `ui-quality`, `seo`, `api-security`, `firebase-security`, `database-security`, `billing-security`, `in-app-purchases`, `developer-tools`, `code-security`, `vulnerability-scanner`, `automation`, `python`, `open-source`
 
 ## Suggested Communities & Directories (Manual Submission Only)
 - GitHub Topics / Awesome Agent & AppSec Lists
