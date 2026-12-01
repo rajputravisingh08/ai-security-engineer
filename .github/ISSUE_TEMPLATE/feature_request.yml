@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new provider adapter, security domain reference, or setup capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Capability Gap
+      description: What stack, workflow, or security domain needs coverage?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Outline how it fits the modular `references/`, `scripts/`, or `data/` registries without duplicating existing guidance.
+    validations:
+      required: false

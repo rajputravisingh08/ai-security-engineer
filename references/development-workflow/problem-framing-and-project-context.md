@@ -1,0 +1,5 @@
+# Problem Framing & Project Context
+
+1. **Understand Before Coding:** Identify the developer's requested outcome, acceptance criteria, failing behavior (if any), existing stack/conventions/constraints, and whether the task requires coding, design, research, testing, or media creation.
+2. **Inspect First:** Read relevant files and prior evidence before asking questions. Never ask the developer to repeat reliable information already available; ask only for missing details that materially affect implementation.
+3. **Reusable Project Context (`templates/project-context.md`):** Consumer projects may maintain a concise project-context file (distinct from this repository's `PROJECT_STATE.md` and `DEVELOPMENT_LOG.md`) recording purpose, stack, preferences, architecture decisions, approved tools, recurring issues/solutions, constraints, status, and test commands. Never store credentials, secrets, or unnecessary sensitive data. Do not claim cross-session learning unless the environment provides persistent memory or approved project storage.

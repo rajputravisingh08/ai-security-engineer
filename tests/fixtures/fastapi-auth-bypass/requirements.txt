@@ -1,0 +1,2 @@
+# Inert training fixture dependencies
+fastapi==0.100.0

@@ -1,0 +1,6 @@
+# Central Design System, Typography & Localization
+
+1. **Central Design System:** Define and reuse shared tokens and components for colors, typography, spacing, radii, elevation, controls, breakpoints, and motion. Avoid arbitrary per-page values and duplicate components. Support dark mode only when required by the project. Reuse the existing framework/design system without adding large dependencies unless existing tools are insufficient.
+2. **Typography & Text:** Keep hierarchy readable and compact; use concise labels, actions, errors, and realistic demo content. Prevent text overflow without hiding important information. Avoid excessive bold/decorative styles, verbose AI-generated copy, and Lorem Ipsum in final UI unless requested.
+3. **Language & Localization:** Follow requested and existing project language/localization conventions. Do not randomly mix Hindi, English, or Hinglish. Use localization resources when available and avoid new hardcoded user-facing strings when a localization system exists.
+4. **Reusable Components:** Prefer shared `Button`, `Input`/`Form Field`, `Select`, `Dialog`, `Card`, `Toast`, `Loading`, `Empty`/`Error State`, `Page Heading`, `Navigation`, `Pagination`, and `Confirmation Dialog` components rather than duplicating slightly different variants.

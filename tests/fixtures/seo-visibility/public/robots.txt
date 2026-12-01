@@ -1,0 +1,4 @@
+# Static fictional test fixture
+User-agent: *
+Allow: /
+Sitemap: https://example.invalid/sitemap.xml

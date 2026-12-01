@@ -1,0 +1,49 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run offline unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate internal Markdown links
+        run: python scripts/check_markdown_links.py
+
+      - name: Validate billing provider registry
+        run: python scripts/billing_provider_registry.py --validate
+
+      - name: Validate agent capability registry
+        run: python scripts/agent_capability_registry.py --validate
+
+      - name: Validate skill playbook registry
+        run: python scripts/skill_playbook_registry.py --validate
+
+      - name: Run repository hygiene check
+        run: python scripts/structure_validator.py .
+
+      - name: Run setup inspector self-check
+        run: python scripts/setup_repository.py --root . --mode inspect

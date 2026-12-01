@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "catalog": [
+    {
+      "capability_id": "local-shell-python",
+      "name": "Local Shell & Python Runtime",
+      "category": "code_analysis",
+      "provider": "host-environment",
+      "supported_io": ["cli", "json", "markdown"],
+      "prerequisites": "Local workspace access and Python 3.9+ runtime",
+      "approval_required": false,
+      "cost_category": "no-cost",
+      "limitations": ["Static catalog definition only; runtime availability must be observed per session."],
+      "safe_fallback": "Static file inspection only."
+    },
+    {
+      "capability_id": "browser-research",
+      "name": "Host Browser Research",
+      "category": "browser_research",
+      "provider": "host-agent-browser",
+      "supported_io": ["url", "html", "text"],
+      "prerequisites": "Host-provided browser tool and user scope",
+      "approval_required": false,
+      "cost_category": "unknown",
+      "limitations": ["No CAPTCHA/MFA/paywall/login bypass; no private scraping."],
+      "safe_fallback": "Continue offline and mark live source verification NOT VERIFIED."
+    },
+    {
+      "capability_id": "external-ai-planner",
+      "name": "External AI Planning & Research Adapter",
+      "category": "external_ai",
+      "provider": "host-or-api-adapter",
+      "supported_io": ["prompt-text", "structured-text"],
+      "prerequisites": "Authorized native integration or API credentials + user approval",
+      "approval_required": true,
+      "cost_category": "usage-based",
+      "limitations": ["Never send secrets/private data; treat output as untrusted suggestions."],
+      "safe_fallback": "Use primary agent local reasoning and verified documentation."
+    },
+    {
+      "capability_id": "image-generation",
+      "name": "Image Generation & Editing",
+      "category": "image_generation",
+      "provider": "host-image-tool",
+      "supported_io": ["prompt", "png", "webp", "svg"],
+      "prerequisites": "Host image tool and asset authorization",
+      "approval_required": false,
+      "cost_category": "unknown",
+      "limitations": ["Verify generated file exists, opens, and matches dimensions."],
+      "safe_fallback": "Use existing project assets or mark asset generation NOT TESTED."
+    },
+    {
+      "capability_id": "video-generation",
+      "name": "Video Generation & Rendering",
+      "category": "video",
+      "provider": "host-video-tool",
+      "supported_io": ["storyboard", "mp4"],
+      "prerequisites": "Authorized video tool",
+      "approval_required": true,
+      "cost_category": "unknown",
+      "limitations": ["Never claim video was rendered without verified playable output."],
+      "safe_fallback": "Provide storyboard/script only and mark rendering UNAVAILABLE."
+    },
+    {
+      "capability_id": "design-figma-canva",
+      "name": "External Design Tools (Figma / Canva)",
+      "category": "design",
+      "provider": "host-mcp-design",
+      "supported_io": ["design-spec", "svg", "png"],
+      "prerequisites": "Connected user account and explicit authorization",
+      "approval_required": true,
+      "cost_category": "paid/plan-gated",
+      "limitations": ["Never assume Figma or Canva accounts are connected."],
+      "safe_fallback": "Create local design plan and original code implementation."
+    }
+  ],
+  "observations": []
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "providers": [
+    {
+      "provider_id": "google-play",
+      "category": "app_store",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification", "subscription_status", "entitlement_handling", "notifications", "refunds_revocations", "sandbox_testing", "account_setup"],
+      "required_access": "Google Play Console + linked GCP service account (least-privilege Play Developer API)",
+      "limitations": ["Live Play Developer API and console checks are NOT TESTED offline."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "apple-app-store",
+      "category": "app_store",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification", "subscription_status", "entitlement_handling", "notifications", "refunds_revocations", "sandbox_testing", "account_setup"],
+      "required_access": "App Store Connect API Key (Key ID, Issuer ID, .p8 private key in secret manager)",
+      "limitations": ["Live App Store Server API and Sandbox Apple ID tests are NOT TESTED offline."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "amazon-appstore",
+      "category": "app_store",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification"],
+      "required_access": "Amazon Developer Account + RVS shared secret",
+      "limitations": ["RVS specifics NOT VERIFIED against live docs; requires store adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "samsung-galaxy-store",
+      "category": "app_store",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification"],
+      "required_access": "Samsung Seller Portal + IAP API credentials",
+      "limitations": ["Samsung IAP server API details NOT VERIFIED; requires store adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "huawei-appgallery",
+      "category": "app_store",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification"],
+      "required_access": "AppGallery Connect OAuth client credentials",
+      "limitations": ["AppGallery IAP server API details NOT VERIFIED; requires store adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "stripe",
+      "category": "billing_provider",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification", "subscription_status", "entitlement_handling", "notifications", "refunds_revocations", "sandbox_testing"],
+      "required_access": "Restricted Stripe secret key + webhook signing secret",
+      "limitations": ["Live Stripe API and test-mode webhook delivery are NOT TESTED offline."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "revenuecat",
+      "category": "billing_provider",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification", "subscription_status", "entitlement_handling", "notifications", "sandbox_testing"],
+      "required_access": "RevenueCat API key + webhook authorization header",
+      "limitations": ["Live RevenueCat API calls are NOT TESTED offline."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "adapty",
+      "category": "billing_provider",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["server_verification", "subscription_status", "entitlement_handling", "notifications"],
+      "required_access": "Adapty API key + webhook secret",
+      "limitations": ["Adapty SDK/webhook details NOT VERIFIED; requires billing-provider adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "paddle",
+      "category": "billing_provider",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["catalog", "client_purchase_flow", "server_verification", "subscription_status", "notifications"],
+      "required_access": "Paddle API key + webhook secret",
+      "limitations": ["Paddle Billing webhook/API details NOT VERIFIED; requires billing-provider adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "store-native",
+      "category": "billing_provider",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["server_verification", "entitlement_handling"],
+      "required_access": "Target app store API credentials",
+      "limitations": ["Depends on target app_store adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "firebase",
+      "category": "backend_cloud",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["entitlement_handling", "account_setup"],
+      "required_access": "Firebase project role (least-privilege; never Owner/Editor in runtime)",
+      "limitations": ["Live Firebase project deploy and Cloud Functions runtime are NOT TESTED offline."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "gcp-iam",
+      "category": "cloud_identity",
+      "status": "PARTIALLY SUPPORTED",
+      "capabilities": ["account_setup"],
+      "required_access": "GCP IAM service account with minimum required roles",
+      "limitations": ["Live IAM bindings require manual setup and user approval."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "aws-iam",
+      "category": "cloud_identity",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["account_setup"],
+      "required_access": "AWS IAM role + Secrets Manager",
+      "limitations": ["Live AWS IAM checks are NOT TESTED offline; requires adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    },
+    {
+      "provider_id": "supabase",
+      "category": "backend_cloud",
+      "status": "REQUIRES_ADAPTER",
+      "capabilities": ["entitlement_handling", "account_setup"],
+      "required_access": "Supabase service_role key in Edge Functions only + RLS",
+      "limitations": ["Live Supabase project checks are NOT TESTED offline; requires adapter."],
+      "official_docs": "NOT VERIFIED (offline)"
+    }
+  ]
+}

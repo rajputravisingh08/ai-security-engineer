@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a bug, false claim, broken link, or script error in AI Security Engineer
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: Clear description of what happened vs. expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Command, script, or agent workflow that triggered the issue (do NOT include secrets or private tokens).
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version (`python --version`), and AI coding agent used (if applicable).
+    validations:
+      required: false
