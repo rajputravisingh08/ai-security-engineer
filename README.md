@@ -1,5 +1,7 @@
 # AI Security Engineer
 
+[![Validate](https://github.com/rajputravisingh08/ai-security-engineer/actions/workflows/validate.yml/badge.svg)](https://github.com/rajputravisingh08/ai-security-engineer/actions/workflows/validate.yml)
+
 **AI Security Engineer** is an open-source, modular skill and Python 3.9+ offline toolkit that enables AI coding agents to act as both **Software Developer** and **Autonomous Application Security Engineer**.
 
 ## What Problem It Solves

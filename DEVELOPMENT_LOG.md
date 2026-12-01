@@ -298,3 +298,10 @@
 
 - Added maintainer attribution (`Ravi Pratap Singh (@rajputravisingh08)`) in `README.md` and manual open-source directory/community guidance in `docs/launch-announcement.md`.
 - Confirmed `git ls-remote origin` exits `0` with empty remote refs (push pending interactive Git Credential Manager sign-in).
+
+## 2026-12-02 — GitHub Push, 20 Topics, Hosted CI Pass (Python 3.9 & 3.12) & v1.0.0 Release
+
+- Authenticated Git Credential Manager via browser OAuth (`rajputravisingh08`) and pushed `main` (`a7de392`) cleanly to `https://github.com/rajputravisingh08/ai-security-engineer`.
+- Configured 20 GitHub repository topics (`agent-skills`, `ai-agents`, `ai-security`, `api-security`, `appsec`, `automation`, `billing-security`, `code-security`, `database-security`, `developer-tools`, `devsecops`, `firebase-security`, `in-app-purchases`, `open-source`, `python`, `security-audit`, `seo`, `ui-quality`, `ui-ux`, `vulnerability-scanner`), Discussions, `security` label, and `rajputravisingh08` public profile + profile `README.md`.
+- Verified hosted GitHub Actions **Validate** workflow (`runs/46751076621`): `validate (ubuntu-24.04, 3.9)` **Success** and `validate (ubuntu-latest, 3.12)` **Success**.
+- Finalized `CHANGELOG.md` (`## [1.0.0] - 2026-12-02`), added verified CI badge to `README.md`, updated `PROJECT_STATE.md` and `NEXT_TASK.md`, tagged `v1.0.0`, and prepared GitHub Release `v1.0.0`.
