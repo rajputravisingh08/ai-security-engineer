@@ -38,6 +38,7 @@
 - **[Universal Product Architect (UPA)](universal-product-architect/README.md)** (6 topic files + `README.md` + `examples/` + `templates/project-blueprint.md`, `scripts/validate_upa.py`, `scripts/validate_mermaid.py`) — Load when designing a new product blueprint, UI/UX page/screen structure, folder tree, database schema, or cost-aware tech stack.
 - **[UI Reliability Engineer (UIRE)](ui-reliability-engineer/README.md)** (5 topic files + `README.md` + `templates/reliability-audit.md`, `scripts/validate_uire.py`) — Load when building or auditing buttons, double-click protection, granular loading, API race conditions, forms, auth/OTP, uploads, payments, or accessibility.
 - **[Human-Centered UI & Design System Engineer (HCUI)](human-centered-ui-engineer/README.md)** (5 topic files + `README.md` + `templates/design-system-template.md`, `scripts/validate_hcui.py`) — Load when designing user-centered UIs, semantic color tokens, strict gradient discipline, or WCAG 2.2 accessibility.
+- **[Autonomous Research & Browser Intelligence Engineer (ARBIE)](autonomous-research-browser-intelligence/README.md)** (4 topic files + `README.md` + `templates/asset-manifest-template.json`, `scripts/validate_arbie.py`) — Load when evaluating research needs, discovering licensed images, consulting external AIs, or optimizing research tokens.
 
 ## Remaining Backlog (Not Yet Implemented)
 - Planned secondary categories in Phase 4 domains (`07`, `09`, `10`, `12`, `13`, `15`, `17`, `18`) as needed.

@@ -1,0 +1,18 @@
+{
+  "project_mode": "demo",
+  "generated_at": "YYYY-MM-DD",
+  "assets": [
+    {
+      "asset_name": "hero-banner",
+      "source_url": "https://images.unsplash.com/photo-...",
+      "original_page_url": "https://unsplash.com/photos/...",
+      "provider": "Unsplash",
+      "license": "Unsplash License",
+      "attribution": "Photo by <Creator> on Unsplash",
+      "retrieval_date": "YYYY-MM-DD",
+      "usage_purpose": "Homepage hero banner",
+      "local_path": null,
+      "production_suitable": true
+    }
+  ]
+}

@@ -319,4 +319,5 @@
 ## 2026-12-03 — Human-Centered UI & Design System Engineer (HCUI) Integration
 
 - Created `references/human-centered-ui-engineer/` (6 files covering strict gradient policy, semantic color tokens, design tokens, user psychology & familiarity, platform/WCAG 2.2 accessibility, and developer design rationale), `templates/design-system-template.md`, `scripts/validate_hcui.py` (with `--scan-gradients`), and `tests/test_hcui_skill.py`.
+- Integrated **Autonomous Research & Browser Intelligence Engineer (ARBIE)** into `references/autonomous-research-browser-intelligence/` (5 files), `templates/asset-manifest-template.json`, `templates/ai-consultation-request.md`, `templates/research-report.md`, `scripts/validate_arbie.py`, and `tests/test_arbie_skill.py`.
 - Integrated into `SKILL.md`, `README.md`, `references/README.md`, and `.github/workflows/validate.yml` using the existing repository folder structure.

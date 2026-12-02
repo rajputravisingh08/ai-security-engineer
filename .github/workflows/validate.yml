@@ -58,6 +58,7 @@ jobs:
           python scripts/validate_mermaid.py --root references/universal-product-architect
           python scripts/validate_uire.py
           python scripts/validate_hcui.py
+          python scripts/validate_arbie.py
 
       - name: Validate Universal Product Architect (UPA)
         run: |
@@ -65,3 +66,4 @@ jobs:
           python scripts/validate_mermaid.py --root references/universal-product-architect
           python scripts/validate_uire.py
           python scripts/validate_hcui.py
+          python scripts/validate_arbie.py
