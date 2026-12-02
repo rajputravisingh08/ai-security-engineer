@@ -89,3 +89,6 @@ python scripts/skill_playbook_registry.py --validate
 ## License & Maintainer
 - **Maintainer:** Ravi Pratap Singh (`@rajputravisingh08`)
 - **License:** Licensed under the [Apache License 2.0](LICENSE).
+
+## Cross-Cutting Product Architecture
+- **[Universal Product Architect (UPA)](references/universal-product-architect/README.md)** — Cross-platform product classification, UI/UX page/screen specification, folder/database/hosting architecture, and 22-section blueprint generator ([templates/project-blueprint.md](templates/project-blueprint.md)).

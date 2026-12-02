@@ -51,3 +51,8 @@ jobs:
 
       - name: Run setup inspector self-check
         run: python scripts/setup_repository.py --root . --mode inspect
+
+      - name: Validate Universal Product Architect (UPA)
+        run: |
+          python scripts/validate_upa.py
+          python scripts/validate_mermaid.py --root references/universal-product-architect

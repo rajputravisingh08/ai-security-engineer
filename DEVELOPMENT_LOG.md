@@ -305,3 +305,8 @@
 - Configured 20 GitHub repository topics (`agent-skills`, `ai-agents`, `ai-security`, `api-security`, `appsec`, `automation`, `billing-security`, `code-security`, `database-security`, `developer-tools`, `devsecops`, `firebase-security`, `in-app-purchases`, `open-source`, `python`, `security-audit`, `seo`, `ui-quality`, `ui-ux`, `vulnerability-scanner`), Discussions, `security` label, and `rajputravisingh08` public profile + profile `README.md`.
 - Verified hosted GitHub Actions **Validate** workflow (`runs/46751076621`): `validate (ubuntu-24.04, 3.9)` **Success** and `validate (ubuntu-latest, 3.12)` **Success**.
 - Finalized `CHANGELOG.md` (`## [1.0.0] - 2026-12-02`), added verified CI badge to `README.md`, updated `PROJECT_STATE.md` and `NEXT_TASK.md`, tagged `v1.0.0`, and prepared GitHub Release `v1.0.0`.
+
+## 2026-12-03 — Universal Product Architect (UPA) Sibling Skill
+
+- Created `skills/universal-product-architect/` as a self-contained sibling skill (`SKILL.md`, 6 modular `references/`, 3 `templates/`, 5 `examples/`, `scripts/validate_skill.py`, `scripts/validate_mermaid.py`, `tests/test_skill_structure.py`, `tests/test_activation_scenarios.md`).
+- Integrated into `README.md` (`## Sibling Skills`) and `.github/workflows/validate.yml` without altering `ai-security-engineer`'s root architecture.

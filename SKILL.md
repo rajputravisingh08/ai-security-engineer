@@ -28,6 +28,7 @@ Before running checks, determine what the host agent environment supports:
 - **No Shell / Read-Only Sandbox**: Inspect manifest and source files directly, perform static code review, and mark all CLI and dynamic checks as `NOT TESTED`.
 - **Browser / Playwright**: Use only against explicitly authorized local or staging targets for controlled XSS/CSRF/session verification.
 
+- **Universal Product Architect (UPA)**: When a user describes a new software product or requests a full product/UI/UX/folder/database/hosting blueprint, load relevant files from `references/universal-product-architect/` and output using `templates/project-blueprint.md`.
 - **Universal Future Project Setup (`"Setup this repository."`)**: When asked to configure any repository, follow [universal-project-setup.md](references/development-workflow/universal-project-setup.md) and run `python scripts/setup_repository.py --root . --mode inspect` (or `--mode write-setup` without overwriting existing user files) to configure canonical `AGENTS.md`, `SETUP_PLAN.md`, and `SETUP_REPORT.md`.
 
 ---
