@@ -1,15 +1,10 @@
----
-trigger: always_on
-description: "Strictly consult ChatGPT in the browser for a responsive multi-device UI/UX plan before implementing or redesigning any app, website, web app, or UI/UX."
----
-
 # Mandatory UI/UX Planning Rule (All Apps, Websites & Devices)
 
-Whenever the user or anyone asks to create, redesign, fix, or make any **mobile app, desktop app, website, webpage, web app, or UI/UX** responsive:
+Whenever creating, redesigning, fixing, or making any **mobile app, desktop app, website, webpage, web app, or UI/UX** responsive:
 
 1. **Consult ChatGPT First**:
-   - Before writing or modifying UI layout code, use the `browser` subagent to open `https://chatgpt.com`.
-   - Describe the app/website's exact platform (Mobile App / Desktop App / Website / Web App), structure, screens/views, and requirements, and ask ChatGPT for a concrete, production-ready UI/UX plan and layout blueprint covering **Mobile (`360–767px` / phones)**, **Tablet (`768–1023px` / tablets)**, and **Desktop (`1024px+` / laptops & monitors)**.
+   - Before writing or modifying UI layout code, use the browser automation tool (`https://chatgpt.com`) when available and authorized.
+   - Describe the app or website's exact platform (Mobile App / Desktop App / Website / Web App), structure, screens/views, and requirements, and ask ChatGPT for a concrete, production-ready UI/UX plan and layout blueprint covering **Mobile (`360–767px` / phones)**, **Tablet (`768–1023px` / tablets)**, and **Desktop (`1024px+` / laptops & monitors)**.
    - *(If ChatGPT is gated by login/CAPTCHA, report the block clearly instead of bypassing any gate.)*
 
 2. **Build for Every Device Properly (Never Shrink Desktop or Stretch Phone)**:
