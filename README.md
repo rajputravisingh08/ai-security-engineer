@@ -92,3 +92,4 @@ python scripts/skill_playbook_registry.py --validate
 
 ## Cross-Cutting Product Architecture
 - **[Universal Product Architect (UPA)](references/universal-product-architect/README.md)** — Cross-platform product classification, UI/UX page/screen specification, folder/database/hosting architecture, and 22-section blueprint generator ([templates/project-blueprint.md](templates/project-blueprint.md)).
+- **[UI Reliability Engineer (UIRE)](references/ui-reliability-engineer/README.md)** — Interaction state machine, double-click & idempotency protection, granular loading, API race conditions, form/auth/OTP protection, upload/payment reliability, and accessibility ([templates/reliability-audit.md](templates/reliability-audit.md)).

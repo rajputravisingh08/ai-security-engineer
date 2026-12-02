@@ -36,6 +36,7 @@
 - **[Universal App Store & Billing Integration](app-store-billing/README.md)** (11 files + `data/billing-provider-registry.json`, `templates/billing-integration-plan.md`, `templates/billing-integration-report.md`) — Load for app-store, IAP, subscription, virtual-currency, billing-backend, and separate-account integrations.
 - **[Universal API, Client, Token & Database Security](api-client-database-security/README.md)** (6 files + `checklists/api-client-database-security.md`, `templates/api-security-assessment.md`) — Load for end-to-end client-to-backend-to-database trust boundaries, BOLA/IDOR, token/session, and DB/Firebase exposure reviews.
 - **[Universal Product Architect (UPA)](universal-product-architect/README.md)** (6 topic files + `README.md` + `examples/` + `templates/project-blueprint.md`, `scripts/validate_upa.py`, `scripts/validate_mermaid.py`) — Load when designing a new product blueprint, UI/UX page/screen structure, folder tree, database schema, or cost-aware tech stack.
+- **[UI Reliability Engineer (UIRE)](ui-reliability-engineer/README.md)** (5 topic files + `README.md` + `templates/reliability-audit.md`, `scripts/validate_uire.py`) — Load when building or auditing buttons, double-click protection, granular loading, API race conditions, forms, auth/OTP, uploads, payments, or accessibility.
 
 ## Remaining Backlog (Not Yet Implemented)
 - Planned secondary categories in Phase 4 domains (`07`, `09`, `10`, `12`, `13`, `15`, `17`, `18`) as needed.

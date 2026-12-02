@@ -310,3 +310,8 @@
 
 - Created `skills/universal-product-architect/` as a self-contained sibling skill (`SKILL.md`, 6 modular `references/`, 3 `templates/`, 5 `examples/`, `scripts/validate_skill.py`, `scripts/validate_mermaid.py`, `tests/test_skill_structure.py`, `tests/test_activation_scenarios.md`).
 - Integrated into `README.md` (`## Sibling Skills`) and `.github/workflows/validate.yml` without altering `ai-security-engineer`'s root architecture.
+
+## 2026-12-03 — UI Reliability Engineer (UIRE) Integration
+
+- Created `references/ui-reliability-engineer/` (6 files covering 12-state interaction model, double/multi-click + backend idempotency, 4-level granular loading & API race-condition prevention, multi-layer form/auth/OTP protection, upload/payment/session reliability, framework patterns, accessibility, observability, and automated testing), `templates/reliability-audit.md`, `scripts/validate_uire.py`, and `tests/test_uire_skill.py`.
+- Integrated into `SKILL.md`, `README.md`, `references/README.md`, and `.github/workflows/validate.yml` using the existing repository folder structure.
